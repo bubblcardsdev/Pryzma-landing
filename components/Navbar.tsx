@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import heroImage from "../public/Images/headerlogo.avif"
+// import heroImage from "../public/Images/headerlogo.avif"
+import heroImage from "../public/Images/LogoNew.png"
 import { useRouter,usePathname } from "next/navigation";
 
 
