@@ -1,5 +1,5 @@
 import React from "react";
-import aboutLogo from "../../public/Images/aboutLogo.png"
+import aboutLogo from "../../public/Images/AboutMapLogo.png"
 import dollarCoin from "../../public/Images/dollar.png"
 import starDuo from "../../public/Images/start.png"
 import Image from "next/image";

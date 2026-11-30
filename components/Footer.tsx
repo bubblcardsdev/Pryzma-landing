@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import Logo from "../public/Images/fotterLogo.svg"
+import Logo from "../public/Images/footerLogoNew.png"
 import ColorLogo from "../public/Images/headerlogo.avif"
 
 export default function Footer({ light = false }: { light?: boolean }) {
