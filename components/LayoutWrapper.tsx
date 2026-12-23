@@ -15,6 +15,7 @@ export default function LayoutWrapper({
   const hideLayoutPages = [
     "/terms-conditions",
     "/privacy-policy",
+    "/support",
   ];
 
   const shouldHideLayout = hideLayoutPages.includes(pathname);

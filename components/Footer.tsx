@@ -41,6 +41,13 @@ export default function Footer({ light = false }: { light?: boolean }) {
               >
                 Terms of Service
               </Link>
+
+              <Link
+                href="/support"
+                className="hover:underline whitespace-nowrap"
+              >
+                Support
+              </Link>
             </div>
           </div>
         </div>
